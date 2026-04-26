@@ -1,6 +1,6 @@
 # AWS Assignments Index
 
-This repository contains the converted Markdown instructions for 11 AWS assignments.
+This repository contains the converted Markdown instructions for 13 AWS assignments.
 
 ## Assignments List
 
@@ -26,6 +26,10 @@ This repository contains the converted Markdown instructions for 11 AWS assignme
     -   Automating deployment using EC2 User Data scripts.
 11. **[Assignment 11: Build Scaling Plans in AWS](assignment-11-build-scaling-plans-in-aws.md)**
     -   Configuring Auto Scaling Groups and Elastic Load Balancers (ELB).
+14. **[Assignment 14: Create an Elastic IP for an Instance](assignment-14-create-an-elastic-ip-for-an-instance.md)**
+    -   Learn how to create and assign an Elastic IP to an EC2 instance.
+15. **[Assignment 15: Create Serverless Computing Service using AWS Lambda](assignment-15-create-serverless-computing-service-using-aws-lambda.md)**
+    -   Create and deploy a simple AWS Lambda function.
 
 ---
 
